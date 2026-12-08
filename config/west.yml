@@ -10,5 +10,9 @@ manifest:
     - name: zmk
       remote: zmkfirmware
       import: app/west.yml
+    - name: lbu-faw36-module
+      url: https://github.com/LittleBigUser/lbu-faw36-module.git
+      revision: main
+      path: modules/lbu-faw36-module
   self:
     path: config
