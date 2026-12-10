@@ -106,7 +106,7 @@
  *                 `-----------------------'        `-----------------------'
  */
                         bindings = <
-     &kp KP_DEVIDE      &kp KP_N7       &kp KP_N8      &kp KP_N9      &kp KP_MULTIPLY     &kp N6         &kp N7         &kp N8         &kp N9         &kp N0
+     &kp KP_DIVIDE      &kp KP_N7       &kp KP_N8      &kp KP_N9      &kp KP_MULTIPLY     &kp N6         &kp N7         &kp N8         &kp N9         &kp N0
      &kp KP_DOT         &kp KP_N4       &kp KP_N5      &kp KP_N6      &kp KP_N0           &kp KP_ENTER   &kp COMMA      &kp PLUS       &kp HASH       &kp ACUTE
      &mt LSHFT KP_MINUS &mt LCTRL KP_N1 &mt LGUI KP_N2 &mt LALT KP_N3 &mt RALT KP_PLUS    &mt RALT RCBR  &mt LALT RPAR  &mt RGUI BSLH  &mt RCTRL GT   &mt RSHFT RSBR
                                         &trans         &trans         &trans              &trans         &trans         &trans
