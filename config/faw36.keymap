@@ -48,7 +48,7 @@
      &kp Q          &kp W          &kp E          &kp R          &kp T          &kp Y          &kp U          &kp I          &kp O          &kp P
      &kp A          &kp S          &kp D          &kp F          &kp G          &kp H          &kp J          &kp K          &kp L          &kp SZ
      &mt LSHFT Z    &mt LCTRL X    &mt LGUI C     &mt LALT V     &mt RALT B     &mt RALT N     &mt LALT M     &mt RGUI AE    &mt RCTRL OE   &mt RSHFT UE
-                                   &mo LYR_L      &kp SPACE      &kp ESC        &kp RET        &kp TAB        &mo LYR_R
+                                   &kp ESC        &kp SPACE      &mo LYR_L      &mo LYR_R      &kp TAB        &kp RET
                 >;
             sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP &inc_dec_kp PG_UP PG_DN>;
         };
