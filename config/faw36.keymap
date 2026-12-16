@@ -67,7 +67,7 @@
  */
                         bindings = <
       &kp N5             &kp N4              &kp N3              &kp N2              &kp N1              &kp N6              &kp N7              &kp N8              &kp N9              &kp N0
-      &kp CRCM           &kp PIPE            &kp MINUS           &kp DOT             &kp BSPC            &kp DEL             &kp COMMA           &kp PLUS            &kp HASH            &kp ACUTE
+      &kp CRCM           &kp RA(LT)          &kp MINUS           &kp DOT             &kp BSPC            &kp DEL             &kp COMMA           &kp PLUS            &kp HASH            &kp ACUTE
       &mt LSHFT LSBR     &mt LCTRL LT        &mt LGUI FSLH       &mt LALT LPAR       &mt RALT LCBR       &mt RALT RCBR       &mt LALT RPAR       &mt RGUI BSLH       &mt RCTRL GT        &mt RSHFT RSBR
                                              &trans              &trans              &trans              &trans              &trans              &trans
                 >;
