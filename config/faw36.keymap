@@ -55,41 +55,41 @@
         layer_left {
 /* Left Layer
  * ,---------------------------------------.        ,---------------------------------------.
- * |   5   |   4   |   3   |   2   |   1   |        | KP  = | HOME  |  UP   |  END  | PGUP  |
+ * |   5   |   4   |   3   |   2   |   1   |        |   6   |   7   |   8   |   9   |   0   |
  * |-------+-------+-------+-------+-------|        |-------+-------+-------+-------+-------|
- * |   ^   |   |   |   -   |   .   | BSPC  |        | ENTER | LEFT  | DOWN  | RIGHT | PGDWN |
+ * |   ^   |   |   |   -   |   .   | BSPC  |        |  DEL  |   ,   |   +   |   #   |   ´   |
  * |-------+-------+-------+-------+-------|        |-------+-------+-------+-------+-------|
- * |   [   |   <   |   /   |   (   |   {   |        |       |       |       |       |  INS  |
+ * |   [   |   <   |   /   |   (   |   {   |        |   }   |   )   |   \   |   >   |   ]   |
  * | LSHFT | LCTRL | LGUI  | LALT  | RALT  |        | RALT  | LALT  | RGUI  | RCTRL | RSHFT |
  * `---------------+-------+-------+-------|        |-------+-------+-------+---------------'
  *                 | TRANS | TRANS | TRANS |        | TRANS | TRANS | TRANS |
  *                 `-----------------------'        `-----------------------'
  */
                         bindings = <
-     &kp N5         &kp N4         &kp N3         &kp N2         &kp N1         &kp KP_EQUAL   &kp HOME       &kp UP         &kp END        &kp PGUP
-     &kp CRCM       &kp PIPE       &kp MINUS      &kp DOT        &kp BSPC       &kp KP_ENTER   &kp LEFT       &kp DOWN       &kp RIGHT      &kp PGDN
-     &mt LSHFT LSBR &mt LCTRL LT   &mt LGUI FSLH  &mt LALT LPAR  &mt RALT LCBR  &kp RALT       &kp LALT       &kp RGUI       &kp RCTRL      &mt RSHFT INS
-                                   &trans         &trans         &trans         &trans         &trans         &trans
+      &kp N5             &kp N4              &kp N3              &kp N2              &kp N1              &kp N6              &kp N7              &kp N8              &kp N9              &kp N0
+      &kp CRCM           &kp PIPE            &kp MINUS           &kp DOT             &kp BSPC            &kp DEL             &kp COMMA           &kp PLUS            &kp HASH            &kp ACUTE
+      &mt LSHFT LSBR     &mt LCTRL LT        &mt LGUI FSLH       &mt LALT LPAR       &mt RALT LCBR       &mt RALT RCBR       &mt LALT RPAR       &mt RGUI BSLH       &mt RCTRL GT        &mt RSHFT RSBR
+                                             &trans              &trans              &trans              &trans              &trans              &trans
                 >;
         };
         layer_right {
 /* Navigation Keys
  * ,---------------------------------------.        ,---------------------------------------.
- * | KP  / | KP  7 | KP  8 | KP  9 | KP  * |        |   6   |   7   |   8   |   9   |   0   |
+ * | KP  / | KP  7 | KP  8 | KP  9 | KP  * |        | KP  = | HOME  |  UP   |  END  | PGUP  |
  * |-------+-------+-------+-------+-------|        |-------+-------+-------+-------+-------|
- * | KP  , | KP  4 | KP  5 | KP  6 | KP  0 |        |  DEL  |   ,   |   +   |   #   |   ´   |
+ * | KP  , | KP  4 | KP  5 | KP  6 | KP  0 |        | ENTER | LEFT  | DOWN  | RIGHT | PGDWN |
  * |-------+-------+-------+-------+-------|        |-------+-------+-------+-------+-------|
- * | KP  - | KP  1 | KP  2 | KP  3 | KP  + |        |   }   |   )   |   \   |   >   |   ]   |
+ * | KP  - | KP  1 | KP  2 | KP  3 | KP  + |        |       |       |       |       |  INS  |
  * | LSHFT | LCTRL | LGUI  | LALT  | RALT  |        | RALT  | LALT  | RGUI  | RCTRL | RSHFT |
  * `---------------+-------+-------+-------|        |-------+-------+-------+---------------'
  *                 | TRANS | TRANS | TRANS |        | TRANS | TRANS | TRANS |
  *                 `-----------------------'        `-----------------------'
  */
                         bindings = <
-     &kp KP_DIVIDE      &kp KP_N7       &kp KP_N8      &kp KP_N9      &kp KP_MULTIPLY     &kp N6         &kp N7         &kp N8         &kp N9         &kp N0
-     &kp KP_DOT         &kp KP_N4       &kp KP_N5      &kp KP_N6      &kp KP_N0           &kp DEL        &kp COMMA      &kp PLUS       &kp HASH       &kp ACUTE
-     &mt LSHFT KP_MINUS &mt LCTRL KP_N1 &mt LGUI KP_N2 &mt LALT KP_N3 &mt RALT KP_PLUS    &mt RALT RCBR  &mt LALT RPAR  &mt RGUI BSLH  &mt RCTRL GT   &mt RSHFT RSBR
-                                        &trans         &trans         &trans              &trans         &trans         &trans
+     &kp KP_DIVIDE       &kp KP_N7           &kp KP_N8           &kp KP_N9           &kp KP_MULTIPLY     &kp KP_EQUAL        &kp HOME            &kp UP              &kp END             &kp PGUP
+     &kp KP_DOT          &kp KP_N4           &kp KP_N5           &kp KP_N6           &kp KP_N0           &kp KP_ENTER        &kp LEFT            &kp DOWN            &kp RIGHT           &kp PGDN
+     &mt LSHFT KP_MINUS  &mt LCTRL KP_N1     &mt LGUI KP_N2      &mt LALT KP_N3      &mt RALT KP_PLUS    &kp RALT            &kp LALT            &kp RGUI            &kp RCTRL           &mt RSHFT INS
+                                             &trans              &trans              &trans              &trans              &trans              &trans
                 >;
         };
         layer_both {
@@ -97,7 +97,7 @@
  * ,---------------------------------------.        ,---------------------------------------.
  * |  F 5  |  F 4  |  F 3  |  F 2  |  F 1  |        |  F 6  |  F 7  |  F 8  |  F 9  |  F10  |
  * |-------+-------+-------+-------+-------|        |-------+-------+-------+-------+-------|
- * | RESET |  BT2  |  BT1  |  F12  |  F11  |        | BTCLR |       | BTDC1 | BTDC2 | RESET |
+ * | RESET |  BT1  |  BT0  |  F12  |  F11  |        | BTCLR |       | BTDC0 | BTDC1 | RESET |
  * |-------+-------+-------+-------+-------|        |-------+-------+-------+-------+-------|
  * | CLCK  | SLCK  | KP_NUM| PAUSE |       |        |       | PSCRN | LNLCK | LSLCK | LCLCK |
  * | LSHFT | LCTRL | LGUI  | LALT  | RALT  |        | RALT  | LALT  | RGUI  | RCTRL | RSHFT |
